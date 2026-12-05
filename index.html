@@ -291,7 +291,7 @@ footer { padding: 40px 0; border-top: 1px solid var(--border); }
       <a href="#guide">使用指南</a>
       <a href="#changelog">更新日志</a>
     </div>
-    <a href="https://github.com/989xinye/Barrel/releases/download/v2.04/Barrelv2.04.dmg" class="nav-download">下载</a>
+    <a href="https://github.com/989xinye/Barrel/releases/download/v2.05/Barrel-2.05.dmg" class="nav-download">下载</a>
   </div>
 </nav>
 
@@ -302,9 +302,9 @@ footer { padding: 40px 0; border-top: 1px solid var(--border); }
   <p class="tagline fade-up delay-2">在 Apple Silicon Mac 上通过 Wine 运行 Windows 游戏</p>
   <p class="tagline-en fade-up delay-2">Run Windows games & Steam on Apple Silicon Macs</p>
   <div class="hero-actions fade-up delay-3">
-    <a href="https://github.com/989xinye/Barrel/releases/download/v2.04/Barrelv2.04.dmg" class="btn-primary">
+    <a href="https://github.com/989xinye/Barrel/releases/download/v2.05/Barrel-2.05.dmg" class="btn-primary">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-      下载 Barrel 2.04
+      下载 Barrel 2.05
     </a>
     <a href="#features" class="btn-secondary">了解更多</a>
   </div>
@@ -482,16 +482,16 @@ footer { padding: 40px 0; border-top: 1px solid var(--border); }
 <div class="download-cta">
   <h2>准备好开始了吗？</h2>
   <p>免费下载，内置全部运行时，开箱即用</p>
-  <a href="https://github.com/989xinye/Barrel/releases/download/v2.02/Barrel-v2.04.dmg" class="btn-primary">
+  <a href="https://github.com/989xinye/Barrel/releases/download/v2.05/Barrel-2.05.dmg" class="btn-primary">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-    下载 Barrel 2.04 (DMG)
+    下载 Barrel 2.05 (DMG)
   </a>
   <div class="download-info">
     <span>macOS 12+ · Apple Silicon</span>
     <span>·</span>
     <span>~725 MB</span>
     <span>·</span>
-    <span>v2.04</span>
+    <span>v2.05</span>
   </div>
 </div>
 
@@ -505,42 +505,50 @@ footer { padding: 40px 0; border-top: 1px solid var(--border); }
     <div class="changelog">
 
       <div class="version-entry">
-        <div class="version-tag">1.0.17</div>
+        <div class="version-tag">2.05</div>
         <div class="version-body">
-          <h4>性能面板</h4>
-          <p>新增屏幕右上角置顶毛玻璃性能小窗，每秒刷新 CPU%、内存、GPU%、运行时长。开关状态持久化，窗口忽略鼠标不挡操作。CS2 帧数联动自动写入 cl_showfps 1。</p>
+          <h4>开发者鸣谢 · Wine 降内存 · 标签页与检查更新修复</h4>
+          <p>完善关于页的项目作者与 Wine / DXVK / DXMT 鸣谢名单；降低 Wine 后台内存开销，M1 上运行更清爽；修复设置标签形状渲染 bug；修复检查更新一直检测失败的问题——改为多源回退，api.github.com 不通时自动改走 github.com 网页源，并把每一步写进日志方便排查。</p>
         </div>
       </div>
 
       <div class="version-entry">
-        <div class="version-tag">1.0.15</div>
+        <div class="version-tag">2.04</div>
         <div class="version-body">
-          <h4>CS2 实测打通</h4>
-          <p>启动选项固化为 -dx11 -console -novid（D3D11 → DXMT），实测进主菜单、画面正常、进程稳定。备选 -vulkan（Vulkan → MoltenVK）也可用。</p>
+          <h4>新增检查更新 · 非 Steam EXE 兼容</h4>
+          <p>首次加入检查更新功能，启动时后台拉取 GitHub 最新版本并提示；提升对非 Steam 可执行文件的兼容性；修复若干界面细节。</p>
         </div>
       </div>
 
       <div class="version-entry">
-        <div class="version-tag">1.0.12</div>
+        <div class="version-tag">2.02</div>
         <div class="version-body">
-          <h4>FreeType 字体渲染</h4>
-          <p>内置 WS12Wine 运行时补上 FreeType 字体渲染库（此前缺失导致原生控件文字不显示），从内置 Wine-11.21 移植并补齐 libpng/libbz2/libbrotli 依赖。</p>
+          <h4>Rosetta 2 检测 · 诊断优化</h4>
+          <p>针对苹果新系统移除 Rosetta 2 的情况新增检测与提示；调整图标大小；优化诊断卡顿。小提示：部分游戏的独占全屏会与 macOS 全屏冲突，CS 系列建议用全屏窗口模式，避免画面异常。</p>
         </div>
       </div>
 
       <div class="version-entry">
-        <div class="version-tag">1.0.10</div>
+        <div class="version-tag">2.01</div>
         <div class="version-body">
-          <h4>DXMT 集成 · 修复 Unity 闪退</h4>
-          <p>内置 WS12Wine 运行时集成 DXMT（D3D11 → Metal 直连），Feature Level 提升到 11.1 满级。实测米塔 MiSide 稳定运行。装了 DXMT 的运行时在界面显示橙色「测试版」徽章。</p>
+          <h4>英文完善 · 性能面板置顶 · UI 修复</h4>
+          <p>补齐上一版不完善的英文翻译；性能面板改为可置顶；日志支持自由收放；修复 UI 串行与错位（此前未对 UI 做隔离所致）。依旧适配主流 GalGame。</p>
         </div>
       </div>
 
       <div class="version-entry">
-        <div class="version-tag">1.0.8</div>
+        <div class="version-tag">2.0</div>
         <div class="version-body">
-          <h4>运行时内置 + 自动修复</h4>
-          <p>三套 Wine 运行时全部内置进 DMG，装完即用。自动移植 TLS 加密库、自动写入 Steam 域名 IP 到 hosts。每次启动 Steam 自动修复 DNS。</p>
+          <h4>极简重构 · 液态玻璃 · 引导简化</h4>
+          <p>移除旧版繁杂的参数面板，改用极简风格布局；引入基于 NSVisualEffectView 的动态液态玻璃特效，并提供开关（低配机型可关闭以省 GPU）；简化新手引导——只需新建容器再点「启动 Steam」，后台自动完成初始化、字体注入与环境配置。已适配约 70% 的 GalGame。提醒：不要运行带内核级反作弊的游戏。</p>
+        </div>
+      </div>
+
+      <div class="version-entry">
+        <div class="version-tag">1.0.18</div>
+        <div class="version-body">
+          <h4>Steam 文字渲染 · CS2 离线打通</h4>
+          <p>注入缺失的 FreeType 字体库，修复 Steam 界面文字无法渲染；界面层切换至 CPU 软件渲染，解决 CEF 黑屏死锁并为 3D 释放 GPU；修复 Steam IPC 管道连接错误。Source 2（CS2）适配：重构虚拟内存分配，绕过 2GB 内存溢出限制，8GB M1 实测跑通离线人机。注：受 DXMT 转译损耗影响，复杂场景会掉帧；VAC 有封号风险，仅限离线使用。</p>
         </div>
       </div>
 
@@ -553,7 +561,7 @@ footer { padding: 40px 0; border-top: 1px solid var(--border); }
   <div class="container footer-inner">
     <p>Barrel — Wine Runtime Shell for Apple Silicon Mac</p>
     <div class="footer-links">
-      <a href="https://github.com/989xinye/Barrel/releases/download/v2.02/Barrel-v2.02.dmg">下载</a>
+      <a href="https://github.com/989xinye/Barrel/releases/download/v2.05/Barrel-2.05.dmg">下载</a>
       <a href="#features">功能</a>
       <a href="#changelog">更新日志</a>
     </div>
